@@ -6,7 +6,7 @@ from fabric.api import task, env
 from fabric.contrib.files import exists
 from fabric.context_managers import cd
 
-env.hosts = ['smallweb1.openprescribing.net']
+env.hosts = ['smallweb1.ebmdatalab.net']
 env.forward_agent = True
 env.colorize_errors = True
 
